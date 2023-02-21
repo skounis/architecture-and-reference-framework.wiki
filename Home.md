@@ -1,6 +1,6 @@
 Welcome to the architecture-and-reference-framework wiki!
 
-## Actions - Notes and Example
+## Actions - Notes and Examples
 
 Download the artifact
 ```yml
